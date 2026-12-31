@@ -44,18 +44,18 @@
     - Fargate への移行で運用負荷の軽減が可能な設計としました。
 
 ### 3. デプロイ戦略
-  - 本アプリは、安全なリリースと継続的な運用を両立するため、状況に応じたデプロイ方式を採用しています。
+  - 本アプリは、安全なリリースと継続的な運用を両立するため、状況に応じたデプロイ方式を採用しました。
 
   - **ローリングアップデート（通常運用時）**
-    - 通常運用時はローリングアップデートを、Minimum healthy percent : 0% / Maximum percent : 100% で実施しています。
-    - 起動するインスタンスを1つに抑え、リソース効率と運用コストを最適化しています。
+    - 通常運用時はローリングアップデートを、Minimum healthy percent : 0% / Maximum percent : 100% で実施しました。
+    - 起動するインスタンスを1つに抑え、リソース効率と運用コストを最適化しました。
 
   - **Blue/Greenデプロイ（インフラ刷新時）**
     - Amazon Linux 2 サポート終了にともなう Amazon Linux 2023 への移行に際し、CodeDeploy を用いた Blue/Greenデプロイ を採用しました。
     - 新環境の正常性を確認してからトラフィックを切り替えることで、新旧インスタンスの切り替えと、ロールバック経路の確保を実現しました。
 
 ### 4. アーキテクチャ設計
-  - 本アプリは、設計意図で示した方針をもとに、以下の構成としています。
+  - 本アプリは、設計意図で示した方針をもとに、以下の構成としました。
 
   - **AWS構成図**
     - [https://vinylhousegarage.github.io/kouden-summary/aws-diagram.svg](https://vinylhousegarage.github.io/kouden-summary/aws-diagram.svg)
@@ -175,8 +175,8 @@
     | イメージ管理 | ECR |
     | IaC | Terraform |
 
-### 8. アプリURL
-  - [https://kouden-summary.com](https://kouden-summary.com)
+### 8. 公開状況
+  - 本アプリはポートフォリオとしての公開を停止しています。
 
 ### 9. ライセンス
-  - このプロジェクトは [MIT License](https://github.com/vinylhousegarage/kouden-summary/blob/main/LICENSE) のもとで公開されています。
+  - 本プロジェクトのソースコードは [MIT License](https://github.com/vinylhousegarage/kouden-summary/blob/main/LICENSE) のもとで公開されています。
